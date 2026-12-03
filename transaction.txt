@@ -1,4 +1,3 @@
 transtion service
 neft service
 imps service
-Processing Fee: 5000
